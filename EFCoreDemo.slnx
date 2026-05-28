@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EFCore.Application/EFCoreDemo.Application.csproj" />
+  <Project Path="EFCoreDemo.API/EFCoreDemo.API.csproj" />
+  <Project Path="EFCoreDemo.Domian/EFCoreDemo.Domian.csproj" />
+  <Project Path="EFCoreDemo.Infrastructure/EFCoreDemo.Infrastructure.csproj" />
+</Solution>
